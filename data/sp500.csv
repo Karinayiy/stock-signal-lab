@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,Industrials
 ADSK,Autodesk,Information Technology
 AEE,Ameren,Utilities
 AEP,American Electric Power,Utilities
-AES,AES Corporation,Utilities
 AFL,Aflac,Financials
 AIG,American International Group,Financials
 AIZ,Assurant,Financials
@@ -389,6 +388,7 @@ REG,Regency Centers,Real Estate
 REGN,Regeneron Pharmaceuticals,Health Care
 RF,Regions Financial Corporation,Financials
 RJF,Raymond James Financial,Financials
+RKT,Rocket Companies,Financials
 RL,Ralph Lauren Corporation,Consumer Discretionary
 RMD,ResMed,Health Care
 ROK,Rockwell Automation,Industrials
@@ -406,6 +406,7 @@ SJM,J.M. Smucker Company (The),Consumer Staples
 SKYD,Skydance,Communication Services
 SLB,Schlumberger,Energy
 SMCI,Supermicro,Information Technology
+SN,SharkNinja,Consumer Discretionary
 SNA,Snap-on,Industrials
 SNDK,Sandisk,Information Technology
 SNPS,Synopsys,Information Technology
@@ -428,7 +429,6 @@ SYY,Sysco,Consumer Staples
 T,AT&T,Communication Services
 TDG,TransDigm Group,Industrials
 TDY,Teledyne Technologies,Information Technology
-TECH,Bio-Techne,Health Care
 TEL,TE Connectivity,Information Technology
 TER,Teradyne,Information Technology
 TFC,Truist Financial,Financials
