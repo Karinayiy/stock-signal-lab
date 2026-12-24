@@ -39,7 +39,6 @@ APH,Amphenol,Information Technology
 APO,Apollo Global Management,Financials
 APP,AppLovin,Communication Services
 APTV,Aptiv,Consumer Discretionary
-ARE,Alexandria Real Estate Equities,Real Estate
 ARES,Ares Management,Financials
 ATO,Atmos Energy,Utilities
 AVGO,Broadcom,Information Technology
@@ -281,6 +280,7 @@ LIN,Linde plc,Materials
 LITE,Lumentum,Information Technology
 LLY,Lilly (Eli),Health Care
 LMT,Lockheed Martin,Industrials
+LNG,Cheniere Energy,Energy
 LNT,Alliant Energy,Utilities
 LOW,Lowe's,Consumer Discretionary
 LRCX,Lam Research,Information Technology
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Materials
 MMM,3M,Industrials
 MNST,Monster Beverage,Consumer Staples
 MO,Altria,Consumer Staples
-MOS,Mosaic Company (The),Materials
 MPC,Marathon Petroleum,Energy
 MPWR,Monolithic Power Systems,Information Technology
 MRK,Merck & Co.,Health Care
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Financials
 RKT,Rocket Companies,Financials
 RL,Ralph Lauren Corporation,Consumer Discretionary
 RMD,ResMed,Health Care
+ROIV,Roivant Sciences,Health Care
 ROK,Rockwell Automation,Industrials
 ROL,"Rollins, Inc.",Industrials
 ROP,Roper Technologies,Information Technology
